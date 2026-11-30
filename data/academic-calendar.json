@@ -4,7 +4,7 @@
     "label": "홍익대학교 공식 학사일정",
     "url": "https://www.hongik.ac.kr/kr/education/academic-schedule001.do"
   },
-  "fetchedAt": "2026-11-05T16:57:37Z",
+  "fetchedAt": "2026-11-30T23:33:17Z",
   "academicYears": [
     2025,
     2026
@@ -939,6 +939,22 @@
       "endDate": "2026-10-09"
     },
     {
+      "id": "547cefdc175c393c",
+      "title": "2026학년도 2학기 강의평가",
+      "type": "academic",
+      "sourceUrl": "https://www.hongik.ac.kr/kr/education/academic-schedule001.do",
+      "date": "2026-11-23",
+      "endDate": "2027-01-04"
+    },
+    {
+      "id": "46e2cc257bd22005",
+      "title": "2027학년도 1학기 교내장학금 신청",
+      "type": "academic",
+      "sourceUrl": "https://www.hongik.ac.kr/kr/education/academic-schedule001.do",
+      "date": "2026-11-24",
+      "endDate": "2027-01-07"
+    },
+    {
       "id": "b6097ec2451f529d",
       "title": "2026학년도 2학기 종강",
       "type": "academic",
@@ -1170,14 +1186,6 @@
       "type": "academic",
       "sourceUrl": "https://www.hongik.ac.kr/kr/education/academic-schedule001.do",
       "startMonth": "2026-09",
-      "endMonth": "2026-12"
-    },
-    {
-      "id": "2668d64dc94b5e05",
-      "title": "2027학년도 1학기 교내장학금 신청(기간 별도공지)",
-      "type": "academic",
-      "sourceUrl": "https://www.hongik.ac.kr/kr/education/academic-schedule001.do",
-      "startMonth": "2026-11",
       "endMonth": "2026-12"
     },
     {
