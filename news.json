@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-12T21:19+09:00",
+  "updated": "2026-12-13T18:59+09:00",
   "items": [
+    {
+      "title": "브로드컴·日 토판 합작사, 반도체 유리기판 파일럿 라인 구축…삼성전기 경쟁 불가피",
+      "source": "전자신문",
+      "date": "2026-12-13T17:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QOXFoYWRnQTBIUy0zNVBWajc4Y29CVXhFWlpsMmc5VEdVMjc4VnZRdU5OU3VmUzBBR1VHRzladzlsb0hGLU9jeERVNnZPZw?oc=5"
+    },
+    {
+      "title": "삼성전자, AI 반도체 설계기업 리벨리온에 지분 투자 검토",
+      "source": "전자신문",
+      "date": "2026-12-13T15:31+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PTGxLc3NXaGdqY0ViQVR2QzNUbnZ2eTFZNVk1QnRFZV9aX0RGUmFvTjZTOGdCTzhWbUxkb2ZiVmxYcEdwLU5LVU41THNCUQ?oc=5"
+    },
+    {
+      "title": "[ET시선] 수출 1조 달러 잔치, 초대받은 기업은 단 10곳",
+      "source": "전자신문",
+      "date": "2026-12-13T15:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OZ3BCU3VNanZiNjYzSmdpdmNmUXFqRlItdEF1emdCS2ZMOGNQdkczSzRlLVVqeG1JbGRZWnI5X1lRekY5cnJLODhGVkxhZw?oc=5"
+    },
+    {
+      "title": "반도체 생산·AI데이터센터 운영·첨단냉각장비 제조까지… 전남광주, '대한민국 AI산업 핵심 거점' 도약",
+      "source": "전자신문",
+      "date": "2026-12-13T11:28+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGWERfVzZuRVJkdHVBMU1vZDV4MndlbFF2TWx3a3F5U0hVWjJ2Vm1xdXBlV0ZKUV8xQlBPZjVsZzRTYVQ2YzhoXzVYc0h4UQ?oc=5"
+    },
+    {
+      "title": "SK하이닉스, 'GSA 어워즈' 아시아태평양 부문 2년 연속 수상",
+      "source": "전자신문",
+      "date": "2026-12-13T10:17+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WNzRieUZBSUhjc2tyVHFSN0VzaThzVTZjSUxwamxhQjJub1h4UjJHX0UzNzR5cjhyWk1RMXczUmRDVXVENW5lWUFfdkJWQQ?oc=5"
+    },
+    {
+      "title": "D램 고점 논란에 깊어진 삼성·SK 투자 셈법… `수직 구조` 차세대 D램 승부수 [위클리반도체]",
+      "source": "디지털데일리",
+      "date": "2026-12-13T09:54+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQdHlUMUpwakVQVkpocU5PZHJ2Q3Bqdk1qSVJDVkt6TTc1aXluWEpUbHRPdXNyNFdvbmRzeWUxNmlySjFYMmtIc1pXRzJ2U0RVbGN5NnNxQ0U3NnB6aVllYTF6Vlk?oc=5"
+    },
+    {
+      "title": "SK하이닉스, 美 `GSA 어워즈` 2년 연속 수상… HBM4·분기 매출 100조원 돌파 저력 입증",
+      "source": "디지털데일리",
+      "date": "2026-12-13T09:54+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SWGdISVhfc09VTkViVW5pandSMzdoQXJKRGZFWmJYOWltWkxIOHNvOTV0N3BfU3RTQjFacU5lWlprUXpkZ0FPdTVvYVJPemVQaFdMRFVTZk9uNXVlWFRkSnYwRlQ?oc=5"
+    },
+    {
+      "title": "나주시, 미래산업을 일자리로…민선9기 고용전략 구체화",
+      "source": "전자신문",
+      "date": "2026-12-13T09:38+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PZnJab0R6UFpwWEVlR2VYMURIMF9PZmZTbFc4M1JkS3k5d0NIZTJ0R0NPSXBjVkhCRWtDZ0MtckFIMWw3VTJUQXBvOVZJQQ?oc=5"
+    },
     {
       "title": "낸드처럼 쌓는 D램…삼성·SK 차세대 메모리 기술 경쟁 [반도체레이다]",
       "source": "디지털데일리",
@@ -11,67 +59,19 @@
       "title": "美 양자·첨단반도체 수출통제 확대…헬륨 냉각기·극저온 설계 SW 포함",
       "source": "디지털데일리",
       "date": "2026-12-12T07:23+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95QmxPcDlOZm9ILWlSem9Xek91ZTFWVzNmQ2U0Z2s2bGtucmxMWWM0b0gzdTFsSFdYYjVjb0V2SndlTE1IUGhDa29ucHE0VnZXdmVhVmxiTWdDcldsQzR4dV94Q1g?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFMlZwVnoxa2ZTWktfNUVPRk9ZNHpEaVlScG9XR3JYRVVjb3pZX1ZDdWlWaEl3VU5nQXYxMXgteGpmSHcyUUFwTWpiZlhlR3NIQXNfazBJM3dJbDhvU1FKa2tB?oc=5"
     },
     {
       "title": "美 증시, 반도체주 반등에 나스닥 1.1%↑…엔비디아 `AI 반도체 임대` 전환 주목",
       "source": "디지털데일리",
       "date": "2026-12-12T07:17+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hOHdfZ3dLamdVc3BkM0MzQk1tZkhPYldJMl8xV2NjblhhdXRFUGZCN1ZsbklLaTVhcWd2UjNvWWJVaERVMTM0bFZVSjlpWUplQWM2QUhWa2VaWjN4cEJwalFYa1I?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0M1o1MTZvUnNBYmlJRk5HZkFOT1NNQmIybmxGZVdKY05qZktmdUp2dEdQU0NzSTY1b0hIZEdQbU9ja1hyR3ROYm13VU43UHEwVlpnelAzYTl5Z1VQbVAxeWhB?oc=5"
     },
     {
       "title": "신현송 “해외 금리 오른다고 한국도 따라 올리진 않아”…통화정책 독자성 강조",
       "source": "디지털데일리",
       "date": "2026-12-11T18:04+09:00",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YX2EwejU4SlZTa1ZRVl9XNnBzTHVvalJ5MEttOTRhMXl0d1FET3ZudjdhWTRkb3dyZ1hkcnJJSGtrTUhncGRMN3lwbGU5TzdwUjh6SHA1Y19BWGk0YnZ3M25n?oc=5"
-    },
-    {
-      "title": "후성, 불화수소 세계 1위 日스텔라케미파에 원료 5년간 공급",
-      "source": "디일렉",
-      "date": "2026-12-11T15:44+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rLVNGXzNzRV82NFZGQzljNUxNZWFBeHJVRU5SQm5aT2F5ZnRBMmNOZFlJZ1hOQ2Eyb2gzbHdyY3ZUTmxUQ0g2NEtvaWVfODl5aDlDd1pIZlF5amhKZHlCeDVOWVl4UQ?oc=5"
-    },
-    {
-      "title": "한미반도체, 200억원 규모 자사주 취득 신탁계약",
-      "source": "전자신문",
-      "date": "2026-12-11T14:22+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13Y0h1YmNGWWR2alhSdkpQRU1rdTV0UmIxLUwxRWlhUWRrNDRya1ZvclJqaHBUeFY3VjV6QklGQ3M5eC1rMU15ZU9OWkd4dw?oc=5"
-    },
-    {
-      "title": "딥엑스, 특허 연계 R&D 최우수상…올해 특허 166건 출원",
-      "source": "전자신문",
-      "date": "2026-12-11T14:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2VWNhTV8yWDZBMXNoTmxibllVbURmcnE4dkFiR3M3R1dNSlhYelBQTy0yd2Jwa2oyV0dONEMzVzcyTmFwanU0R2tWbHdDZw?oc=5"
-    },
-    {
-      "title": "삼성 반도체 기술 빼돌려 SK하이닉스 납품·중국 진출 구상까지…대형 로펌 전 대표 구속기소",
-      "source": "디지털데일리",
-      "date": "2026-12-11T13:54+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wOEF5eE1VZE5kY3B3VnNEcGRVeEQ1ejhWbXU1UUFiUzVhYjhMdHRwYmpVZl9udVE2SFRUNWlzem9SV3BGSXBiTE1jaERxS2hSbXktSVg3LVJFenA3SWZ0b1dn?oc=5"
-    },
-    {
-      "title": "시높시스, 반도체 제조 시뮬레이션 플랫폼 '센타우루스 II' 발표",
-      "source": "전자신문",
-      "date": "2026-12-11T13:33+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MazEzUVZyMkNpeGY2ZW5xWkZiUXk1d3NldVdLRGJQRUdoOWtGak9ZeTI0NGtLRktsXzFON0NpSEh1LThzNjJrS2dROFNHQQ?oc=5"
-    },
-    {
-      "title": "김현재 교수팀, 거대 결정립 산화물 개발…“차세대 디스플레이·반도체 적용 기대”",
-      "source": "전자신문",
-      "date": "2026-12-11T13:23+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42b01zRmtFUlhKWmkwaF9SeURxanJCUlhxZzVjYjdvSmM1Wm81SHE0SWVVNnJzTFNFSVRhUFN5dHFGOTQxX3JZbjBVejF1UQ?oc=5"
-    },
-    {
-      "title": "美 국방수권법 절차 표결 부결…대중 반도체 통제 3법 연내 입법 불투명",
-      "source": "전자신문",
-      "date": "2026-12-11T12:42+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CSWtUOHU2c2ZwWGdTM0VydEZQQ2pEeDZPYmVFTThXb2Qzc0h5cXhsMVFvSFVkU1gzYU8xNG5xUXNVV1R4a2xQbkR4NEppUQ?oc=5"
-    },
-    {
-      "title": "충북 전략산업 제조AI 전환 가속…기업 맞춤형 단계별 지원체계 구축 필요",
-      "source": "전자신문",
-      "date": "2026-12-11T09:47+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PLUc4YjYtU3RtZlhVNTlaTjU4amktSWJSMEdHYmhYenlyR0tfdVJSUVNZR0R2NVVFdTdOUG1MS1Y5eDJxako2cy1iV0paQQ?oc=5"
     }
   ]
 }
