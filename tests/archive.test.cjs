@@ -8,10 +8,9 @@ const { validateArchive } = require('../scripts/check-archive.cjs');
 
 test('only subjects with registered files are published, grouped into one entry', () => {
   assert.deepEqual(archive.getPublishedTopics([]), []);
-  const example = archive.getPublishedTopics(require('../archive-data.js'));
-  assert.equal(example.length, 1);
-  assert.equal(example[0].example, true);
-  assert.deepEqual(example[0].files.map(file => file.format), ['PDF', 'PPTX']);
+  const published = archive.getPublishedTopics(require('../archive-data.js'));
+  assert.ok(published.length > 0);
+  assert.ok(published.every(topic => !topic.example));
   const topics = archive.getPublishedTopics([
     { id: 'empty', title: '빈 주제', files: [] },
     { id: 'photo-etch', title: '포토·식각', files: [

@@ -1,14 +1,34 @@
-/* Replace the clearly labelled example with real study materials when ready. */
 (function (root) {
-  var topics = [{
-    id: 'preview-example',
-    title: '자료 미리보기 예시',
-    example: true,
-    files: [
-      { kind: 'report', label: '학습 보고서 예시', path: 'materials/examples/HISEM-preview-example.pdf', filename: 'HISEM_미리보기_예시.pdf' },
-      { kind: 'slides', label: '발표 자료 예시', path: 'materials/examples/HISEM-preview-example.pptx', filename: 'HISEM_미리보기_예시.pptx', previewPath: 'materials/examples/HISEM-preview-example.pdf' }
-    ]
-  }];
+  var topics = [
+    {
+      id: '2026-2-photo-etch',
+      title: '2026-2 · 1조 포토·식각',
+      files: [
+        { kind: 'slides', path: 'materials/2026-2/photo-etch/slides.pdf', filename: 'litho&etch_1조.pdf' }
+      ]
+    },
+    {
+      id: '2026-2-diffusion',
+      title: '2026-2 · 2조 확산',
+      files: [
+        { kind: 'slides', path: 'materials/2026-2/diffusion/slides.pdf', filename: 'diffusion_2조.pdf' }
+      ]
+    },
+    {
+      id: '2026-2-deposition',
+      title: '2026-2 · 3조 증착',
+      files: [
+        { kind: 'slides', path: 'materials/2026-2/deposition/slides.pdf', filename: 'deposition_3조.pdf' }
+      ]
+    },
+    {
+      id: '2026-2-cleaning-cmp',
+      title: '2026-2 · 4조 세정·CMP',
+      files: [
+        { kind: 'slides', path: 'materials/2026-2/cleaning-cmp/slides.pdf', filename: '세정&CMP_4조.pdf' }
+      ]
+    }
+  ];
   if (typeof module === 'object' && module.exports) module.exports = topics;
   else root.HISEM_MATERIALS = topics;
 })(typeof globalThis !== 'undefined' ? globalThis : this);
